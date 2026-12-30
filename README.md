@@ -1,11 +1,13 @@
 # 万象未达之境
 
+**简体中文** · [English](README.en.md)
+
 **创新无止境。** 从参考作品或一句想法里找到打动人的感受，放开形式，构思原创画面。
 
 > 已有的事，后必再有；已行的事，后必再行。日光之下，并无新事。  
 > ——《传道书》1:9
 
-**v0.3.1 · 自由联想**　维护分支 `v0.3`
+**v0.3.1 · 自由联想**　默认分支 `main`
 
 ## 设计原则
 
@@ -17,7 +19,9 @@ Skill 给出方向，具体怎么创作由模型根据用户的意图和作品�
 
 ## 使用
 
-将本分支的 [SKILL.md](SKILL.md) 作为入口。直接提出创作需要即可，例如“保留我的 OC，给我构思一幅考完试回宿舍的画，怪诞一点”。如果需要特定手法或画风，直接说明。角色图片与设定按需提供。
+中文入口为 [SKILL.md](SKILL.md)，英文入口为 [SKILL.en.md](SKILL.en.md)。通过 `SKILL.md` 自动加载时，英文请求会得到使用英文版的指引。
+
+直接提出创作需要即可，例如“保留我的 OC，给我构思一幅考完试回宿舍的画，怪诞一点”。如果需要特定手法或画风，直接说明。角色图片与设定按需提供。
 
 | 材料 | 适合什么时候翻阅 |
 | --- | --- |
@@ -38,4 +42,6 @@ Skill 给出方向，具体怎么创作由模型根据用户的意图和作品�
 | **v0.1** | 2026-12-30 | 历史提交 `5ade65a` | **方朔**（创作原则与命名）<br>**ChatGPT / Codex**（建仓与草案整理） | 确立“拆解关键因素 → 抽离感受 → 放开形式跨媒介构思 → 遮标题检验”理念与案例 001 |
 | **v0.2** | 2026-12-30 | `main` (`dd2d7a9`) | **Gemini**（工程化审评与重构） | 引入 YAML 不变量锁、6 维矩阵、脱敏清单与 3 闸门；实测发现过度僵化、杀死灵气与美感 |
 | **v0.3** | 2026-12-30 | `v0.3` | **方朔**（指出 v0.2 僵化问题、提出直入异类感官视角突破）<br>**Gemini**（重写全套轻量化 Skill 与实测复盘） | 拆除全部工程枷锁，以「外部种子注入 + 直入异类视角（Umwelt）」为联想核心，全面请回 `aesthetics.md` 画面美学 |
-| **v0.3.1** | 2026-12-30 | `v0.3` | **方朔**（明确由模型自由选择方法）<br>**ChatGPT / Codex**（修订指令、参考材料与实验归档 [027166f](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/027166f5d7d1ce06cc897ee33f25b7f86947456c)、[4f326fc](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/4f326fc9bf1ec070a711979a3aa4fcae3d6181c7)、[31a488c](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/31a488c6ed103bad287c7c75210ae9710988c356)）<br>**Gemini**（[7d3a16f](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/7d3a16f6e378bf3973f3f44602b043cbc8475e60)，修复版本表列错位，明确实验资料加载范围，标注实验 001 的历史规则） | 默认直接创作，随机词、异类视角、画面技巧独立可选，允许使用未列出的方法；归档实验 001 原图/对照与实验 003 复盘。 |
+| **v0.3.1** | 2026-12-30 | `v0.3` → `main` | **方朔**（明确由模型自由选择方法）<br>**ChatGPT / Codex**（修订指令、参考材料与实验归档 [027166f](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/027166f5d7d1ce06cc897ee33f25b7f86947456c)、[4f326fc](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/4f326fc9bf1ec070a711979a3aa4fcae3d6181c7)、[31a488c](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/31a488c6ed103bad287c7c75210ae9710988c356)）<br>**Gemini**（[7d3a16f](https://github.com/WX-123467/wanxiang-weida-zhijing/commit/7d3a16f6e378bf3973f3f44602b043cbc8475e60)，修复版本表列错位，明确实验资料加载范围，标注实验 001 的历史规则） | 默认直接创作，随机词、异类视角、画面技巧独立可选，允许使用未列出的方法；归档实验 001 原图/对照与实验 003 复盘。 |
+
+**双语版** · 2026-12-30，方朔提出中英双语需求，ChatGPT / Codex 翻译文档并添加语言切换链接。Skill 版本仍为 v0.3.1。

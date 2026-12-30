@@ -1,6 +1,6 @@
 ---
 name: wanxiang-weida-zhijing
-description: "万象未达之境。用于从参考图、某种感受或一句模糊的想法出发，为 OC 立绘、插画、分镜和跨媒介作品构思原创画面。适合需要灵感、想跳出套路或希望保留感觉却彻底改变形式的创作。"
+description: "万象未达之境。用于从参考图、某种感受或一句模糊的想法出发，为 OC 立绘、插画、分镜和跨媒介作品构思原创画面。适合需要灵感、想跳出套路或希望保留感觉却彻底改变形式的创作。 Create original visual concepts from a reference, a feeling, or a rough idea for character art, illustration, storyboards, or other media."
 version: "0.3.1"
 authors:
   - "方朔（原创理念、v0.2 实测纠偏、直入异类感官视角突破）"
@@ -10,6 +10,10 @@ authors:
 ---
 
 # 万象未达之境
+
+**简体中文** · [English](SKILL.en.md)
+
+For requests in English, use the [English instructions and references](SKILL.en.md).
 
 > 给创作一个方向，把走哪条路留给创作者。
 
