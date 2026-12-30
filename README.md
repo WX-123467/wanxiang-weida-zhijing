@@ -24,10 +24,10 @@ Skill 给出方向，具体怎么创作由模型根据用户的意图和作品�
 | [联想与换位](references/association-and-umwelt.md) | 想从另一种角度理解同一感受 |
 | [随机词库](examples/seeds.md) | 想给联想增加偶然性 |
 | [画面表达](references/aesthetics.md) | 想推敲构图、光影和细节 |
-| [个人偏好](references/preferences.md) | 需要了解常用风格 |
+| [任务偏好](references/preferences.md) | 需要结合用户指定的风格或角色 |
 | [创作案例](examples/golden-cases.md) | 想看具体选择如何影响画面 |
 
-开发复盘保留在 [实验档案](experiments/)，日常创作无需加载。过去版本的设计及试画观察见 [v0.2 至 v0.3 的复盘](experiments/exp-002-v02-postmortem-and-v03-umwelt.md)。
+[街拍原图与十二格对照](experiments/exp-001-relaxed.md) 记录了怎样从画面变化追溯到感受。图片仅供复盘，日常创作不自动加载。过去版本的设计及试画观察见 [v0.2 至 v0.3 的复盘](experiments/exp-002-v02-postmortem-and-v03-umwelt.md)。
 
 ## 版本演进与修改分工
 

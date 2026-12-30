@@ -38,5 +38,7 @@ authors:
 - [联想与换位](references/association-and-umwelt.md) 提供几种打开思路的提问。
 - [随机词库](examples/seeds.md) 在想引入偶然性时提供素材。
 - [画面表达](references/aesthetics.md) 提供构图、光影与取舍的参考。
-- [个人偏好](references/preferences.md) 记录平时的倾向，当次要求优先。
+- [任务偏好](references/preferences.md) 说明怎样使用本次提供的风格与角色资料。
 - [创作案例](examples/golden-cases.md) 展示具体选择带来的效果。
+
+`experiments/` 里的图像只供指定的案例复盘。日常创作不自动加载，也不把其中的人物、姿态或风格当成默认模板。
