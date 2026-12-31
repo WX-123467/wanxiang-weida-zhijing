@@ -1,6 +1,6 @@
 ---
-name: wanxiang-weida-zhijing
-description: "万象未达之境。用于从参考图、某种感受或一句模糊的想法出发，为 OC 立绘、插画、分镜和跨媒介作品构思原创画面。适合需要灵感、想跳出套路或希望保留感觉却彻底改变形式的创作。 Create original visual concepts from a reference, a feeling, or a rough idea for character art, illustration, storyboards, or other media."
+name: beyond-all-forms
+description: "Beyond All Forms — Create original visual concepts from a reference, a feeling, or a rough idea for character art, illustration, storyboards, or other media. 用于从参考图、某种感受或一句模糊的想法出发，为 OC 立绘、插画、分镜和跨媒介作品构思原创画面。适合需要灵感、想跳出套路或希望保留感觉却彻底改变形式的创作。"
 version: "0.3.1"
 authors:
   - "方朔（原创理念、v0.2 实测纠偏、直入异类感官视角突破）"
@@ -9,7 +9,7 @@ authors:
   - "ChatGPT / Codex（按方朔的设计取舍修订 v0.3.1）"
 ---
 
-# 万象未达之境
+# Beyond All Forms
 
 **简体中文** · [English](SKILL.en.md)
 

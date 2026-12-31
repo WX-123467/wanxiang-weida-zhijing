@@ -1,6 +1,6 @@
 ---
-name: wanxiang-weida-zhijing
-description: "Develop original visual ideas for character portraits, illustrations, storyboards, and work across media. Start with a reference image, a feeling, or a half-formed idea. Use this skill to find inspiration, break familiar patterns, or carry a feeling into a completely different form."
+name: beyond-all-forms
+description: "Beyond All Forms — Develop original visual ideas for character portraits, illustrations, storyboards, and work across media. Start with a reference image, a feeling, or a half-formed idea. Use this skill to find inspiration, break familiar patterns, or carry a feeling into a completely different form."
 version: "0.3.1"
 authors:
   - "Fang Shuo (original concept, feedback on v0.2, and the shift to nonhuman perception)"
@@ -9,7 +9,7 @@ authors:
   - "ChatGPT / Codex (v0.3.1 revisions following Fang Shuo’s design decisions)"
 ---
 
-# Beyond Familiar Forms
+# Beyond All Forms
 
 [简体中文](SKILL.md) · **English**
 
