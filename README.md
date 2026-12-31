@@ -31,7 +31,7 @@ Skill 给出方向，具体怎么创作由模型根据用户的意图和作品�
 | [任务偏好](references/preferences.md) | 需要结合用户指定的风格或角色 |
 | [创作案例](examples/golden-cases.md) | 想看具体选择如何影响画面 |
 
-[街拍原图与十二格对照](experiments/exp-001-relaxed.md) 记录了怎样从画面变化追溯到感受。`experiments/` 里的图像与复盘文档仅供指定查阅，日常创作不自动加载。过去版本的设计及试画观察见 [v0.2 至 v0.3 的复盘](experiments/exp-002-v02-postmortem-and-v03-umwelt.md)。
+[街拍重绘与十二格对照](experiments/exp-001-relaxed.md) 记录了怎样从画面变化追溯到感受。`experiments/` 里的图像与复盘文档仅供指定查阅，日常创作不自动加载。过去版本的设计及试画观察见 [v0.2 至 v0.3 的复盘](experiments/exp-002-v02-postmortem-and-v03-umwelt.md)。
 
 [实验 003 · 从蝶翼到欧泊](experiments/exp-003-feeling-to-form.md) 收录四幅自然参考图和试画复盘。用户说出感受，AI 寻找能承载相近感受的不同形式，再由创作者挑选或重组。这个方法可按需使用。
 

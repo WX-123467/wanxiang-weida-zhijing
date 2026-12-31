@@ -13,7 +13,9 @@
 
 ## 1. The original study in v0.1
 
-### Street photograph
+### Street reference (AI reconstruction)
+
+At Fang Shuo’s request, ChatGPT / Codex redrew this image to remove the caption bar. The subject, shoes and pavement differ in detail. The twelve panels below still reflect the original photograph.
 
 ![A person leans against a wall with elbows out and feet apart](assets/exp-001/street-reference.webp)
 

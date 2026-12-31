@@ -40,7 +40,7 @@ A chance word can suggest a relationship, an action, or a metaphor and then disa
 
 Open these archives when revisiting a specific study. The skill leaves them unloaded during ordinary creative work.
 
-- [001 · At ease in public](experiments/exp-001-relaxed.en.md) pairs a street photograph with twelve variations. Which changes alter your first impression?
+- [001 · At ease in public](experiments/exp-001-relaxed.en.md) shows an AI reconstruction alongside the twelve variations made from the original photograph. Which changes alter your first impression?
 - [002 · From v0.2 to v0.3](experiments/exp-002-v02-postmortem-and-v03-umwelt.en.md) looks at three failed studies and two experiments with nonhuman perception.
 - [003 · From butterfly wings to opal](experiments/exp-003-feeling-to-form.en.md) follows four nature references into a mineral study. The artist names a feeling. The AI suggests other forms that might carry it. The artist chooses what to pursue or combine.
 
