@@ -12,14 +12,16 @@ Hold on to the most compelling idea first. Consider tools when it’s time to ma
 
 1. **Viewpoint and scale.** Set the tone at first glance.
    - Try placing the lens millimeters above the moss, looking up from the bed of a lotus pond toward a film of light, or watching rain from just inside a cold windowpane.
-   - Make the difference in scale legible. The smaller the snail looks against the cold steel rail, the more oppressive the rail feels.
+   - Try varying the difference in scale. The smaller the snail looks against the cold steel rail, the more oppressive the rail feels.
 2. **Light and atmosphere.** Light can change the mood.
    - Try pale blue and peach backlight scattered by morning mist, a shifting net of refracted light underwater, a cold diagonal of daylight cutting through a room on an overcast day, or faint film grain at the edges.
-   - Give the air a texture. It might be damp, full of suspended dust, hazy enough to soften the distance, or trembling in the heat.
-3. **Negative space and the path of the eye.** Leave room for a feeling to register.
-   - Resist filling every corner with props to establish the setting. A bank of clear mist, a darkened corner, or a still puddle can give the scene room to breathe.
-   - Use a line already in the scene to guide the eye to the crucial detail. Follow a rail as it curves into fog or a shaft of gold pointing straight at a fish.
-4. **Color and emotional temperature.** To create one focus, try a dominant hue such as cool mist blue, deep emerald green, or warm amber. Reserve the most saturated color for one place, perhaps the two faint yellow headlights, the amber shell, or the reflection at the center of the glow.
+   - Air can have a texture, too. It might be damp, full of suspended dust, hazy enough to soften the distance, or trembling in the heat.
+3. **Density and the path of the eye.**
+   - To convey coming home at last, place one lit window in a wide expanse of night. Or fill the frame with steaming dishes, overlapping sleeves, and chopsticks reaching in from all sides until the tabletop disappears.
+   - In a packed frame, try repetition, overlap, cropping at the edges, and shifts of scale. Everyone reaching to serve you at once might feel like the warmth of being loved or the pressure of too much attention.
+   - Let the chopsticks point to a single detail, give several small gestures equal weight, or let the eye wander as the whole image carries the feeling.
+   - Choose visual density and narrative detail independently. An edge-to-edge composition can keep the story a mystery or tell it in full.
+4. **Color and emotional temperature.** A red dress against pale sky and weathered bone can pull the eye to one spot. Saturated colors echoing across the frame can bring the whole gathering to life.
 5. **The instant something happens.** Catch the third ring of a ripple just spreading, a drop about to fall, a patch of light resting on the ends of someone’s hair, or a feather half an inch above the water.
 
 ### Two ways to describe the same scene
