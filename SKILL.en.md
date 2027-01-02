@@ -1,7 +1,7 @@
 ---
 name: beyond-all-forms
 description: "Beyond All Forms — Develop original visual ideas for character portraits, illustrations, storyboards, and work across media. Start with a reference image, a feeling, or a half-formed idea. Use this skill to find inspiration, break familiar patterns, or carry a feeling into a completely different form."
-version: "0.4"
+version: "0.41"
 authors:
   - "Fang Shuo (original concept, feedback on v0.2, and the shift to nonhuman perception)"
   - "ChatGPT / Codex (initial v0.1 design)"
@@ -27,6 +27,14 @@ When the user asks for a particular original character (OC), retain the features
 ## What can you let go of?
 
 Reimagine the figures, gestures, materials, time, space, composition, even the laws of the world. Feelings can collide or intertwine and give rise to something unexpected. Begin with a clear intention or discover it as you improvise.
+
+## How does the space feel?
+
+After naming the feeling, try changing one spatial relationship before inventing new forms. Where does the image open up? What reaches toward you or recedes? A closed outline can still feel expansive. A curled figure can reach one arm into an open gap. Vary the scale, spacing, direction or connection between shapes and the empty spaces they frame. No arrangement carries a fixed emotion.
+
+When depth matters, choose a viewpoint and describe what overlaps what. Even against a blank background, a hand can rest over a raised knee that hides part of the torso. A sleeve can lead the eye back to the shoulder. Let foreshortening, contact shadows and changes in contrast support the same distances. Use as many planes as the idea needs.
+
+If the subject looks pasted on, imagine removing the blur. Can you still tell what is near, what is far and how they connect? Change one overlap or gap and compare the feeling. Keep the relationship if it matters, even when the subject changes. Flatten the image deliberately when that works better.
 
 ## How might you explore?
 
