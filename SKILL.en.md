@@ -1,7 +1,7 @@
 ---
 name: beyond-all-forms
 description: "Beyond All Forms — Develop original visual ideas for character portraits, illustrations, storyboards, and work across media. Start with a reference image, a feeling, or a half-formed idea. Use this skill to find inspiration, break familiar patterns, or carry a feeling into a completely different form."
-version: "0.41"
+version: "0.42"
 authors:
   - "Fang Shuo (original concept, feedback on v0.2, and the shift to nonhuman perception)"
   - "ChatGPT / Codex (initial v0.1 design)"
@@ -27,6 +27,10 @@ When the user asks for a particular original character (OC), retain the features
 ## What can you let go of?
 
 Reimagine the figures, gestures, materials, time, space, composition, even the laws of the world. Feelings can collide or intertwine and give rise to something unexpected. Begin with a clear intention or discover it as you improvise.
+
+## What gives a form its character?
+
+If a silhouette catches your eye, follow its edge. Where does a steady rhythm break? Where does a rigid outline give way to a loose fold? Try changing just the material or the direction of a turn. If the feeling changes, you have a clue about what matters. You can carry that relationship into another subject. A row of tightly spaced seams opening into loose pleats might become a line of passengers scattering as they leave a station.
 
 ## How does the space feel?
 
@@ -56,7 +60,7 @@ Each resource stands on its own. You can begin without opening any of them.
 
 - [Inspiration library](references/inspiration.en.md) explores identity, association, opposition, and synthesis.
 - [Word bank](examples/seeds.en.md) introduces an element of chance.
-- [Visual expression](references/aesthetics.en.md) explores density, light, color, and the path of the eye.
+- [Visual expression](references/aesthetics.en.md) explores form, density, light, color, and the path of the eye.
 - [Creative preferences](references/preferences.en.md) covers style and character material supplied for the current request.
 - [Worked examples](examples/golden-cases.en.md) shows how specific choices affect an image.
 

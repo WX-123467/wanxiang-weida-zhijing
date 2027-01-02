@@ -8,6 +8,14 @@ What do you want the viewer to see? Sometimes the bend of a single line is enoug
 
 Hold on to the most compelling idea first. Consider tools when it’s time to make it. Complex perspective, legible music notation, or precise typography may take several passes. Explain those trade-offs when they affect a choice the user needs to make.
 
+## How form shapes a feeling
+
+**Follow the pattern.** A circle has a precise geometric rule even though its edge curves. A honeycomb repeats a regular unit. A roof can ripple like fabric. Look at how the contour changes, regardless of origin. For organic forms, borrow a process such as a fern unfurling, ink spreading through water, or erosion exposing successive layers. Even a sharp fork can suggest growth.
+
+**Try a single change.** Imagine the same arched sleeve on the same figure in the same light. Keep the outer arc fixed with a concealed hoop. Let thin silk gather over it, then imagine a polished shell over the hoop. The little folds draw the eye down with gravity. An unbroken highlight may make the shell feel cast in one piece. Which detail supports your reading? A ceremonial setting or a stage costume might change how you interpret the same shell.
+
+**Move the contrast.** A fitted bodice can release into a wandering hem. Shift that movement to the shoulders above a straight skirt and see where the eye goes first. If the appeal lies in a gradual release, an abrupt join may lose it even when both shapes survive. If the change makes little difference, look for another explanation.
+
 ## Choices within the frame
 
 1. **Viewpoint and scale.** Set the tone at first glance.

@@ -1,7 +1,7 @@
 ---
 name: beyond-all-forms
 description: "Beyond All Forms — Create original visual concepts from a reference, a feeling, or a rough idea for character art, illustration, storyboards, or other media. 用于从参考图、某种感受或一句模糊的想法出发，为 OC 立绘、插画、分镜和跨媒介作品构思原创画面。适合需要灵感、想跳出套路或希望保留感觉却彻底改变形式的创作。"
-version: "0.41"
+version: "0.42"
 authors:
   - "方朔（原创理念、v0.2 实测纠偏、直入异类感官视角突破）"
   - "ChatGPT / Codex（v0.1 架构草案）"
@@ -29,6 +29,10 @@ For requests in English, use the [English instructions and references](SKILL.en.
 ## 什么可以放开？
 
 人物、动作、材质、时空、构图乃至世界的运行规律，都可以重新设想。不同感受可以碰撞、交织，也可能催生意料之外的体验。可以带着明确的想法开始，也可以从即兴尝试中逐渐发现想表达的东西。
+
+## 轮廓为什么会打动人？
+
+如果第一眼被轮廓吸引，可以沿着边缘看一圈。哪里一直重复，哪里突然变了？什么地方还绷得很紧，到了哪里就松开了？试着只换材质，或只改一个转折的方向，看看感受是否跟着变。找到起作用的关系后，也可以换个题材。衣裙上密密的缝线化成散开的宽褶，换到车站里，可能就是排成一列的人走出站口，忽然各奔东西。
 
 ## 空间怎样参与表达？
 
@@ -58,7 +62,7 @@ For requests in English, use the [English instructions and references](SKILL.en.
 
 - [创作灵感库](references/inspiration.md) 提供身份、联想、对立、融合等探索方向。
 - [随机词库](examples/seeds.md) 在想引入偶然性时提供素材。
-- [画面表达](references/aesthetics.md) 讨论构图疏密、光影、色彩和视线。
+- [画面表达](references/aesthetics.md) 讨论形态、构图疏密、光影、色彩和视线。
 - [任务偏好](references/preferences.md) 说明怎样使用本次提供的风格与角色资料。
 - [创作案例](examples/golden-cases.md) 展示具体选择带来的效果。
 
